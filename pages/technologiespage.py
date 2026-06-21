@@ -118,8 +118,8 @@ class technology:
             elif(self.expressjs_title.is_visible()):
                 print("Successfully landed in Express JS dev page")
                 self.page.go_back()
-            else:
-                print("Failed to land in correct page")
+            # else:
+            #     print("Failed to land in correct page")
 
 
     def mob_app_dev_hover(self):
